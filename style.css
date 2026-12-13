@@ -1,0 +1,14 @@
+body{margin:0;min-height:100vh;background:linear-gradient(#1d1b4b,#463a7a);color:#fff4dc;font:18px/1.6 "Hind Siliguri","Noto Sans Bengali",sans-serif}
+main{max-width:460px;margin:auto;padding:20px;text-align:center}
+header{display:flex;align-items:center;gap:10px}h1{margin:0;flex:1;text-align:left}
+#moon{width:150px;height:150px;margin:20px auto;border-radius:50%;background:#ffd66b;position:relative;box-shadow:0 0 60px #ffd66b66;animation:breathe 4s ease-in-out infinite}
+#moon i{position:absolute;top:62px;left:32px;width:28px;height:5px;background:#1d1b4b;border-radius:5px;transition:.2s}
+#moon i+i{left:90px}#moon b{position:absolute;top:98px;left:63px;width:24px;height:12px;border-radius:0 0 24px 24px;background:#1d1b4b}
+#moon.awake i{height:28px;top:50px;border-radius:50%}
+@keyframes breathe{50%{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){#moon{animation:none}}
+meter{width:100%;display:block}
+#line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;font-size:28px;gap:2px;margin:20px 0}
+.gap{font:inherit;width:32px;height:48px;padding:0;border:1px dashed #fff4dc66;background:none;color:#ffd66b;border-radius:8px}
+#share{font:inherit;padding:10px 20px;border:0;border-radius:30px;background:#ff8fab;color:#1d1b4b}
+#mem span{display:inline-block;margin:3px;padding:2px 10px;border-radius:20px;background:#ffffff1f;font-size:14px}
